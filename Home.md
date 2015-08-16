@@ -16,35 +16,45 @@ The following table provides an overview of what is implemented and at what matu
 
 SLDS/css: version v0.5.2
 
+Functionality Status options
+
+- - = not implemented yet
+- partial = partial implementation
+- initial = working initial functionality to use the css, API likely to change
+- complete = working functionality based on scope, planned enhancement in ToDo, API could change
+- stable = working functionality in scope, API unlikely to change
+
 
 | Component         | SLDS/css  | Functionality  | ToDo |
 | :---------------- | --------- | :------------- | :--- |
-| Activity Timeline | prototype | -              | implement |
+| Activity Timeline | prototype | -             
 | Badges            | dev ready | -
 | Breadcrumbs
 | Buttons           | dev ready | complete       |
 | Button Groups     | dev ready | initial        | auto overflow |
-| Cards
-| Data Tables
-| Datepickers
-| Dropdowns
-| Forms
-| Grid System
-| Icons
-| Images
-| Lookups
-| Modals
-| Media Objects
-| Notifications
-| Page Headers
-| Pick Lists
-| Pills
-| Popovers
-| Spinners
-| Tabs
-| Tiles
-| Tooltips
-| Trees
+| Cards             | prototype | initial        | |
+| Data Tables       | prototype | complete       | data binding |
+| Datepickers       | prototype | -
+| Dropdowns         | prototype | initial        | data binding, parent integration |
+| Forms (Elements)  | dev ready | initial        | data binding |
+| Forms (Container) | prototype | initial        | data binding, auto create |
+| Grid System       | dev ready | initial
+| Grid Templates    | planned   | -
+| Icons             | prototype | initial        | utility constants
+| Images            | dev ready | complete
+| Lookups           | prototype | -
+| Modals            | prototype | initial
+| Media Objects     | dev ready | complete
+| Notifications     | prototype | initial        | parent integration, toaster auto hide
+| Page Headers      | prototype | partial
+| Pick Lists        | prototype | -
+| Pills             | dev ready | complete
+| Popovers          | prototype | complete | parent positioning + auto display |
+| Spinners          | prototype | complete
+| Tabs              | prototype | -
+| Tiles             | prototype | partial
+| Tooltips          | prototype | complete | parent positioning + auto display |
+| Trees             | prototype | -
 
 
 
