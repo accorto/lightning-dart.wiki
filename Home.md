@@ -24,6 +24,27 @@ SLDS/css: version v0.5.2
 | Breadcrumbs
 | Buttons           | dev ready | complete       |
 | Button Groups     | dev ready | initial        | auto overflow |
+| Cards
+| Data Tables
+| Datepickers
+| Dropdowns
+| Forms
+| Grid System
+| Icons
+| Images
+| Lookups
+| Modals
+| Media Objects
+| Notifications
+| Page Headers
+| Pick Lists
+| Pills
+| Popovers
+| Spinners
+| Tabs
+| Tiles
+| Tooltips
+| Trees
 
 
 
