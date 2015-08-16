@@ -3,14 +3,21 @@
 ### element
 
 Every UI component has a top level **element** (extending HtmlElement, e.g.
-'''
-  /// Popover element
-  final DivElement element = new DivElement()
-    ..classes.add(C_DIALOG)
-    ..attributes[Html0.ROLE] = Html0.ROLE_DIALOG;
-'''
+
+    /// Popover element
+    final DivElement element = new DivElement()
+      ..classes.add(C_DIALOG)
+      ..attributes[Html0.ROLE] = Html0.ROLE_DIALOG;
+
 
 Depending on the component, nested components might be private - or public for extensibility.
+
+### C_ css class constants
+
+The css class names are defined in the component via static constants, e.g.
+
+    static const String C_DIALOG = "slds-dialog";
+
 
 ### idPrefix
 
