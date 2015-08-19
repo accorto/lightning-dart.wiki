@@ -2,9 +2,34 @@ Initially, we tried to limit the scope to just the UI components, but for many c
 
 ## API
 
+The main presentation classes are
+
+    EditorI - API definition
+    - LEditor - Defines Layout
+      - Checkbox - label part of field 
+      - LEditorStd - Layout with label and field
+        - LInput - input based editor
+        - LSelect - list selection
+        - LLookup - selection
+
+The main meta classes are
+
+    DTable - table definition
+    - DColumn - column info
+
+The data classes are
+
+    DRecord - record data
+    - DEntry - data entry = column value
+
+    DataRecord - functionality wrapper for DRecord
+
+The "D" Classes are generated from Protocol Buffers - https://developers.google.com/protocol-buffers - and basically just have set/get methods. Protocol buffers are a language-neutral, platform-neutral extensible mechanism for serializing structured data and very efficient + performant.
+ 
+
 ### EditorI - Base Class
 
-Defines general editor API, e.g.
+Defines general editor API regardless of kind (input, select, lookup, ...)
 
     String get value;
     void set value (String newValue);
