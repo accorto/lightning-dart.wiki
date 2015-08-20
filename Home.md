@@ -28,10 +28,10 @@ Functionality Status options
 | Component         | SLDS/css  | Functionality  | ToDo |
 | :---------------- | --------- | :------------- | :--- |
 | Activity Timeline | prototype | -             
-| Badges            | dev ready | -
-| Breadcrumbs
-| Buttons           | dev ready | complete       |
-| Button Groups     | dev ready | initial        | auto overflow |
+| Badges            | dev ready | complete       |      |
+| Breadcrumbs       | dev ready | complete       |      |
+| Buttons           | dev ready | complete       |      |
+| Button Groups     | dev ready | complete       |      |
 | Cards             | prototype | initial        | |
 | Data Tables       | prototype | complete       | data binding |
 | Datepickers       | prototype | -
