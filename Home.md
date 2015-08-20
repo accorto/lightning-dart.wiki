@@ -42,7 +42,7 @@ Functionality Status options
 | Grid Templates    | planned   | -
 | Icons             | prototype | initial        | utility constants
 | Images            | dev ready | complete
-| Lookups           | prototype | -
+| Lookups           | prototype | complete       | multi-scope |
 | Modals            | prototype | initial
 | Media Objects     | dev ready | complete
 | Notifications     | prototype | initial        | parent integration, toaster auto hide
