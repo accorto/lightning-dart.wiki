@@ -14,8 +14,6 @@ The functionality of some components is simple, but for some quite complex. You 
 
 The following table provides an overview of what is implemented and at what maturity stage.
 
-SLDS/css: version v0.5.2
-
 Functionality Status options
 
 - - = not implemented yet
@@ -40,20 +38,20 @@ Functionality Status options
 | Forms (Container) | prototype | initial        | data binding, auto create |
 | Grid System       | dev ready | initial
 | Grid Templates    | planned   | -
-| Icons             | prototype | initial        | utility constants
+| Icons             | prototype | complete       | |
 | Images            | dev ready | complete
-| Lookups           | prototype | complete       | multi-scope |
+| Lookups           | prototype | partial        | multi-scope, same api as picklist, select |
 | Modals            | prototype | initial
 | Media Objects     | dev ready | complete
 | Notifications     | prototype | initial        | parent integration, toaster auto hide
 | Page Headers      | prototype | partial
-| Pick Lists        | prototype | -
+| Pick Lists        | prototype | partial        | same api as lookup, select
 | Pills             | dev ready | complete
-| Popovers          | prototype | complete | parent positioning + auto display |
+| Popovers          | prototype | complete       | parent positioning + auto display |
 | Spinners          | prototype | complete
-| Tabs              | prototype | -
+| Tabs              | prototype | complete
 | Tiles             | prototype | partial
-| Tooltips          | prototype | complete | parent positioning + auto display |
+| Tooltips          | prototype | complete       | parent positioning + auto display |
 | Trees             | prototype | -
 
 
