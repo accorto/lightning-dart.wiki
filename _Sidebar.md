@@ -1,3 +1,3 @@
-SLDS build: v0.5.2
+SLDS build: v0.8.0
 
-Version: 0.5.2
+Version: 0.8.0
