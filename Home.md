@@ -1,5 +1,7 @@
 Welcome to the lightning-dart wiki!
 
+The documentation is now at http://lightning.accorto.com
+The Status will be embedded directly in the component demo at http://lightningdart.com
 
 ## Status
 
